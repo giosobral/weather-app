@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@100;300;400;500;600;700;800;900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Clima Hoje</title>
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="left-column">
+        <div class="navbar">
+          <img src="./images/logo.svg" alt="Clima Hoje" />
+          <input
+            class="custom-input"
+            type="text"
+            name="search"
+            id="search"
+            placeholder="Procure por cidades"
+          />
+        </div>
+        <div class="showcase">
+          <div class="showcase-text">
+            <h2>Januária</h2>
+            <p>Chance de chuva 50%</p>
+            <h2>29°</h2>
+          </div>
+          <img src="./images/sun-clouds.svg" alt="Sol com poucas nuvens" />
+        </div>
+        <div class="weather-today-container">
+          <div class="hour-container">
+            <p>6:00 AM</p>
+            <img src="./images/sun-cloud.svg" alt="sol com nuvem" />
+            <h2>24°</h2>
+          </div>
+          <div class="hour-container">
+            <p>9:00 AM</p>
+            <img src="./images/sun-clouds.svg" alt="sol com nuvems" />
+            <h2>28°</h2>
+          </div>
+          <div class="hour-container">
+            <p>12:00 PM</p>
+            <img src="./images/sun.svg" alt="sol" />
+            <h2>30°</h2>
+          </div>
+          <div class="hour-container">
+            <p>3:00 PM</p>
+            <img src="./images/sun.svg" alt="sol" />
+            <h2>32°</h2>
+          </div>
+          <div class="hour-container">
+            <p>6:00 PM</p>
+            <img src="./images/clouds.svg" alt="nuvens" />
+            <h2>27°</h2>
+          </div>
+          <div class="hour-container">
+            <p>9:00 PM</p>
+            <img src="./images/moon-clouds.svg" alt="lua com nuvens" />
+            <h2>26°</h2>
+          </div>
+        </div>
+        <div class="conditions-container">
+          <div class="conditions-item">
+            <p>Sensação Térmica</p>
+            <div>
+              <img src="./images/temperature.svg" alt="Sensação Térmica" />
+              <h2>30°</h2>
+            </div>
+          </div>
+          <div class="conditions-item">
+            <p>Chance de Chuva</p>
+            <div>
+              <img src="./images/rain.svg" alt="chance de chuva" />
+              <h2>50%</h2>
+            </div>
+          </div>
+          <div class="conditions-item">
+            <p>vento</p>
+            <div>
+              <img src="./images/wind.svg" alt="vento" />
+              <h2>2</h2>
+              <span>km/h</span>
+            </div>
+          </div>
+          <div class="conditions-item">
+            <p>Índice UV</p>
+            <div>
+              <img src="./images/sun-2.svg" alt="UV" />
+              <h2>4</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <div class="weekly-forecast-container">
+          <div class="day-of-week">
+          <p>Segunda</p>
+          <img src="./images/sun-cloud.svg" alt="parcialmente nublado" />
+          <div class="max-min-temp">
+            <p>29°</p>
+            <p>23</p>
+          </div>
+      </div>
+       <div class="day-of-week">
+          <p>Terça</p>
+          <img src="./images/sun.svg" alt="Sol" />
+          <div class="max-min-temp">
+            <p>33°</p>
+            <p>27</p>
+          </div>
+        </div>
+         <div class="day-of-week">
+          <p>Quarta</p>
+          <img src="./images/sun.svg" alt="Sol" />
+          <div class="max-min-temp">
+            <p>32°</p>
+            <p>26</p>
+          </div>
+        </div>
+         <div class="day-of-week">
+          <p>Quinta</p>
+          <img src="./images/sun-clouds.svg" alt="Sol com nuvens" />
+          <div class="max-min-temp">
+            <p>30°</p>
+            <p>24</p>
+          </div>
+        </div>
+         <div class="day-of-week">
+          <p>Sexta</p>
+          <img src="./images/clouds.svg" alt="Nublado" />
+          <div class="max-min-temp">
+            <p>28°</p>
+            <p>22</p>
+          </div>
+        </div>
+         <div class="day-of-week">
+          <p>Sábado</p>
+          <img src="./images/rain-2.svg" alt="Chuva" />
+          <div class="max-min-temp">
+            <p>26°</p>
+            <p>20</p>
+          </div>
+        </div>
+         <div class="day-of-week">
+          <p>Domingo</p>
+          <img src="./images/sun-clouds.svg" alt="Sol com nuvens" />
+          <div class="max-min-temp">
+            <p>30°</p>
+            <p>25</p>
+          </div>
+        </div>
+        </div>
+    </div>
+  </body>
+</html>

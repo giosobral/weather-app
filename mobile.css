@@ -1,0 +1,116 @@
+@media (max-width: 1024px) {
+  .app-container {
+    display: grid;
+    grid-template-columns: 100%;
+    padding: 20px;
+    grid-column-gap: 0;
+    grid-row-gap: 40px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .navbar > img {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+  .showcase {
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .showcase .showcase-text > h2:first-child {
+    font-size: 2.125rem;
+  }
+
+  .showcase .showcase-text > h2:last-child {
+    font-size: 3.125rem;
+  }
+
+  .showcase .showcase-text > p {
+    font-size: 0.825rem;
+    margin-bottom: 10px;
+  }
+  .showcase > img {
+    width: 180px;
+  }
+  .weather-today-container {
+    overflow-x: scroll;
+    justify-content: center;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .hour-container > p {
+    text-align: center;
+    font-size: 0.825rem;
+  }
+
+  .hour-container > img {
+    width: 60px;
+    height: 50px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .hour-container > h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .conditions-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid: 15px;
+    margin-top: 40px;
+  }
+
+  .conditions-item {
+    min-height: 130px;
+    min-width: 130px;
+    padding: 25px;
+  }
+
+  .conditions-item > p {
+    font-size: 0.825rem;
+    margin-bottom: 10px;
+    color: #8f8f8f;
+  }
+
+  .conditions-item > div {
+    display: flex;
+    align-items: center;
+  }
+
+  .conditions-item > div > h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2a394f;
+    margin-left: 4px;
+  }
+
+  .conditions-item > div > span {
+    font-size: 0.5rem;
+  }
+
+  .day-of-week > p {
+    font-size: 0.925rem;
+  }
+
+  .max-min-temp > p:first-child {
+    font-size: 0.825rem;
+  }
+  .max-min-temp > p:last-child {
+    font-size: 0.825rem;
+  }
+
+  .day-of-week > p,
+  .day-of-week > img,
+  .max-min-temp {
+    flex: 1;
+  }
+}
